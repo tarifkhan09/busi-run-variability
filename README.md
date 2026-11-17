@@ -1,7 +1,7 @@
 # Same Pipeline, Different Answers: code and data
 
-Code, per-run results and per-case scores for the paper *Same Pipeline, Different Answers: Seed, Threshold
-and Input Effects in Transfer Learning for Breast Ultrasound Classification*
+Code, per-run results and per-case scores for the paper *Same Pipeline, Different Answers: Seed, Threshold,
+and Input Effects in Mask-Based Breast Ultrasound Classification*
 (H. Uddin, M. T. Khan, C. Biswas, M. H. Mobarok; Southeast University, Dhaka). Everything needed to check
 or recompute the paper's numbers is here; model weights are not distributed. BUSI itself is not included
 (get it from its authors, Al-Dhabyani et al., 2020).
