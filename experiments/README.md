@@ -18,3 +18,10 @@
 ## Follow-up runs
 
 34 further runs (4.3 GPU-hours, 2026-11-07) were made with `FollowUp_BUSI.ipynb` (same code as `followup_cells.py`), after cells 1–4 of `MultiSeed_BUSI.ipynb`. Their outputs are in `multiseed_results/runs/` with the tag prefixes `native_`, `masksil_`, `whole_` and `det_`.
+
+## Revision experiment (ICEEICT 2027 reviews)
+
+`Revision_BUSI.ipynb` (built by `build_revision_notebook.py` from `revision_cells.py` and cells 1-4 of
+`MultiSeed_BUSI.ipynb`) runs 68 trainings on a Colab T4: 8 same-seed repeats, 50 runs comparing [0, 1] with native
+scaling on a duplicate-free split (`dedup_split.csv`, from `make_dedup_split.py`), and 10 whole-image runs. The design
+and analysis are fixed in `PROTOCOL_revision.md`; `../analysis/revision_analysis.py` computes the numbers.
