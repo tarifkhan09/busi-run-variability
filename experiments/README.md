@@ -24,4 +24,4 @@
 `Revision_BUSI.ipynb` (built by `build_revision_notebook.py` from `revision_cells.py` and cells 1-4 of
 `MultiSeed_BUSI.ipynb`) runs 68 trainings on a Colab T4: 8 same-seed repeats, 50 runs comparing [0, 1] with native
 scaling on a duplicate-free split (`dedup_split.csv`, from `make_dedup_split.py`), and 10 whole-image runs. The design
-and analysis are fixed in `PROTOCOL_revision.md`; `../analysis/revision_analysis.py` computes the numbers.
+and analysis are fixed in `PROTOCOL_revision.md`; `colab_driver_revision.py` starts them in Colab and restarts them after a crash; `../analysis/revision_analysis.py` computes the numbers.
