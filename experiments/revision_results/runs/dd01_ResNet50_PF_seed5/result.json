@@ -1,0 +1,50 @@
+{
+ "val_auroc": 0.9951724137931034,
+ "test_auroc": 0.9465855307640297,
+ "val_at_0.5": {
+  "tp": 29,
+  "tn": 46,
+  "fp": 4,
+  "fn": 0
+ },
+ "test_at_0.5": {
+  "tp": 27,
+  "tn": 46,
+  "fp": 5,
+  "fn": 2
+ },
+ "thr_val": 0.550575315952301,
+ "test_at_thr": {
+  "tp": 27,
+  "tn": 46,
+  "fp": 5,
+  "fn": 2
+ },
+ "tag": "dd01_ResNet50_PF_seed5",
+ "backbone": "ResNet50",
+ "strategy": "PF",
+ "seed": 5,
+ "data": "/content/ms/BUSI_dedup",
+ "note": "duplicate-free split, 01 scaling",
+ "freeze": 0.5,
+ "lr": 0.0001,
+ "epochs_run": 46,
+ "best_epoch": 26,
+ "val_loss_at_best": 0.16747866570949554,
+ "class_weights": {
+  "0": 0.7872340425531915,
+  "1": 1.3703703703703705
+ },
+ "minutes": 8.5,
+ "env": {
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4, 580.82.07",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time": "2026-12-28 18:04:52"
+ }
+}

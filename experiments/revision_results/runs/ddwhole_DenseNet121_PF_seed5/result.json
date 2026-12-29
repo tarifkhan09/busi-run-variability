@@ -1,0 +1,50 @@
+{
+ "val_auroc": 0.9689655172413794,
+ "test_auroc": 0.9513184584178499,
+ "val_at_0.5": {
+  "tp": 27,
+  "tn": 44,
+  "fp": 6,
+  "fn": 2
+ },
+ "test_at_0.5": {
+  "tp": 26,
+  "tn": 45,
+  "fp": 6,
+  "fn": 3
+ },
+ "thr_val": 0.447235643863678,
+ "test_at_thr": {
+  "tp": 26,
+  "tn": 43,
+  "fp": 8,
+  "fn": 3
+ },
+ "tag": "ddwhole_DenseNet121_PF_seed5",
+ "backbone": "DenseNet121",
+ "strategy": "PF",
+ "seed": 5,
+ "data": "/content/ms/BUSI_whole_dedup",
+ "note": "duplicate-free split, whole image, native",
+ "freeze": 0.5,
+ "lr": 0.0001,
+ "epochs_run": 40,
+ "best_epoch": 20,
+ "val_loss_at_best": 0.2211480736732483,
+ "class_weights": {
+  "0": 0.7872340425531915,
+  "1": 1.3703703703703705
+ },
+ "minutes": 9.1,
+ "env": {
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4, 580.82.07",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time": "2026-12-29 01:01:27"
+ }
+}

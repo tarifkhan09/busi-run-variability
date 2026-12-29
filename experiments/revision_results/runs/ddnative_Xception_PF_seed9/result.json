@@ -1,0 +1,50 @@
+{
+ "val_auroc": 0.9951724137931035,
+ "test_auroc": 1.0,
+ "val_at_0.5": {
+  "tp": 28,
+  "tn": 48,
+  "fp": 2,
+  "fn": 1
+ },
+ "test_at_0.5": {
+  "tp": 29,
+  "tn": 51,
+  "fp": 0,
+  "fn": 0
+ },
+ "thr_val": 0.6166584491729736,
+ "test_at_thr": {
+  "tp": 29,
+  "tn": 51,
+  "fp": 0,
+  "fn": 0
+ },
+ "tag": "ddnative_Xception_PF_seed9",
+ "backbone": "Xception",
+ "strategy": "PF",
+ "seed": 9,
+ "data": "/content/ms/BUSI_dedup",
+ "note": "duplicate-free split, native scaling",
+ "freeze": 0.5,
+ "lr": 0.0001,
+ "epochs_run": 48,
+ "best_epoch": 28,
+ "val_loss_at_best": 0.08691543340682983,
+ "class_weights": {
+  "0": 0.7872340425531915,
+  "1": 1.3703703703703705
+ },
+ "minutes": 8.8,
+ "env": {
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4, 580.82.07",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time": "2026-12-29 01:01:27"
+ }
+}

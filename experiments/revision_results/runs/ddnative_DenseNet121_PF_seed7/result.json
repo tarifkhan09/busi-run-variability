@@ -1,0 +1,50 @@
+{
+ "val_auroc": 0.9993103448275862,
+ "test_auroc": 1.0,
+ "val_at_0.5": {
+  "tp": 29,
+  "tn": 48,
+  "fp": 2,
+  "fn": 0
+ },
+ "test_at_0.5": {
+  "tp": 29,
+  "tn": 51,
+  "fp": 0,
+  "fn": 0
+ },
+ "thr_val": 0.7117503881454468,
+ "test_at_thr": {
+  "tp": 29,
+  "tn": 51,
+  "fp": 0,
+  "fn": 0
+ },
+ "tag": "ddnative_DenseNet121_PF_seed7",
+ "backbone": "DenseNet121",
+ "strategy": "PF",
+ "seed": 7,
+ "data": "/content/ms/BUSI_dedup",
+ "note": "duplicate-free split, native scaling",
+ "freeze": 0.5,
+ "lr": 0.0001,
+ "epochs_run": 44,
+ "best_epoch": 24,
+ "val_loss_at_best": 0.048071105033159256,
+ "class_weights": {
+  "0": 0.7872340425531915,
+  "1": 1.3703703703703705
+ },
+ "minutes": 9.3,
+ "env": {
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4, 580.82.07",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time": "2026-12-28 22:38:46"
+ }
+}
