@@ -9,10 +9,10 @@
 \begin{document}
 
 \begin{tikzpicture}
-\begin{axis}[width=8.6cm, height=7.32cm, ymin=-0.7, ymax=11.7,
+\begin{axis}[width=8.6cm, height=6.26cm, ymin=-0.7, ymax=11.7,
   ytick={11,10,9,8,7,6,5,4,3,2,1,0}, yticklabels={{DenseNet121 PF},{Xception PF},{InceptionV3 PF},{ResNet50 PF},{VGG16 PF},{DenseNet121 FT},{Xception FT},{InceptionV3 FT},{ResNet50 FT},{VGG16 FT},{DenseNet121 PF, shape},{VGG16 PF, shape}},
   xmin=-0.15, xmax=4.6951, xtick={0.0000,0.6931,1.0986,1.7918,2.3979,3.0445,3.9318,4.5951}, xticklabels={0,1,2,5,10,20,50,98},
-  ticklabel style={font=\footnotesize}, label style={font=\small}, xlabel={Test errors (FP + FN), log scale},
+  ticklabel style={font=\footnotesize}, label style={font=\small}, xlabel={Test errors $x$ (FP + FN), $\log(1+x)$ scale},
   xmajorgrids, grid style={black!10}, axis line style={black!70}, tick align=outside,
   legend cell align=left, legend style={font=\footnotesize, draw=none, legend columns=2, at={(0.4,1.01)}, anchor=south,
   /tikz/every even column/.append style={column sep=6pt}}]

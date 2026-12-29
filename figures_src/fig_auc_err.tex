@@ -9,8 +9,8 @@
 \begin{document}
 
 \begin{tikzpicture}
-\begin{axis}[width=8.6cm, height=5.0cm, xmin=0.96, xmax=1.002, ymin=-0.15, ymax=4.6951,
-  ytick={0.0000,0.6931,1.0986,1.7918,2.3979,3.0445,3.9318,4.5951}, yticklabels={0,1,2,5,10,20,50,98}, xlabel={Test AUROC}, ylabel={Test errors at 0.5 (log scale)},
+\begin{axis}[width=8.6cm, height=4.3cm, xmin=0.96, xmax=1.002, ymin=-0.15, ymax=4.6951,
+  ytick={0.0000,0.6931,1.0986,1.7918,2.3979,3.0445,3.9318,4.5951}, yticklabels={0,1,2,5,10,20,50,98}, xlabel={Test AUROC}, ylabel={Errors at 0.5, $\log(1+x)$},
   xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=3},
   ticklabel style={font=\footnotesize}, label style={font=\small}, grid=major, grid style={black!10},
   axis line style={black!70}, legend cell align=left,

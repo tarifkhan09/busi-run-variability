@@ -1,0 +1,29 @@
+dd01 DenseNet121                   n=5 test=80 AUROC 0.9996 [0.9986-1.0000] err@0.5 1.4 [0-4] err@t 1.6 [0-3] Brier 0.023 [0.001-0.081] ECE 0.065 [0.007-0.199]
+dd01 Xception                      n=5 test=80 AUROC 0.9996 [0.9986-1.0000] err@0.5 1.2 [0-3] err@t 1.0 [0-2] Brier 0.022 [0.004-0.042] ECE 0.082 [0.012-0.177]
+dd01 InceptionV3                   n=5 test=80 AUROC 0.9989 [0.9973-1.0000] err@0.5 1.8 [1-2] err@t 2.0 [1-3] Brier 0.022 [0.010-0.034] ECE 0.053 [0.024-0.106]
+dd01 ResNet50                      n=5 test=80 AUROC 0.9666 [0.9466-0.9804] err@0.5 4.6 [2-7] err@t 4.6 [2-7] Brier 0.049 [0.022-0.085] ECE 0.063 [0.031-0.145]
+dd01 VGG16                         n=5 test=80 AUROC 0.9969 [0.9953-0.9986] err@0.5 1.8 [1-4] err@t 2.8 [1-7] Brier 0.031 [0.014-0.070] ECE 0.084 [0.020-0.229]
+dd01: total errors at 0.5 54, at t 60
+ddnative DenseNet121               n=5 test=80 AUROC 0.9995 [0.9973-1.0000] err@0.5 0.6 [0-1] err@t 0.6 [0-1] Brier 0.009 [0.001-0.016] ECE 0.034 [0.009-0.080]
+ddnative Xception                  n=5 test=80 AUROC 0.9993 [0.9980-1.0000] err@0.5 0.8 [0-2] err@t 2.0 [0-4] Brier 0.014 [0.003-0.040] ECE 0.059 [0.013-0.143]
+ddnative InceptionV3               n=5 test=80 AUROC 0.9982 [0.9953-1.0000] err@0.5 2.0 [1-4] err@t 1.6 [0-3] Brier 0.030 [0.010-0.073] ECE 0.089 [0.025-0.195]
+ddnative ResNet50                  n=5 test=80 AUROC 0.9978 [0.9959-0.9993] err@0.5 1.6 [1-2] err@t 2.4 [1-4] Brier 0.016 [0.010-0.021] ECE 0.029 [0.018-0.035]
+ddnative VGG16                     n=5 test=80 AUROC 0.9991 [0.9980-1.0000] err@0.5 6.2 [4-10] err@t 1.4 [1-3] Brier 0.063 [0.037-0.114] ECE 0.102 [0.060-0.182]
+ddnative: total errors at 0.5 56, at t 40
+ResNet50 AUROC, native minus [0,1], smallest paired difference: 0.0189
+whole image, native DenseNet121    n=5 test=80 AUROC 0.9648 [0.9513-0.9763] err@0.5 8.0 [7-9] err@t 7.6 [5-11] Brier 0.077 [0.066-0.088] ECE 0.092 [0.073-0.120]
+whole image, native VGG16          n=5 test=80 AUROC 0.9263 [0.8857-0.9419] err@0.5 14.8 [12-17] err@t 13.4 [12-15] Brier 0.123 [0.099-0.143] ECE 0.119 [0.079-0.140]
+original split, TF 2.22, VGG16 [0,1] n=5 test=98 AUROC 0.9997 [0.9991-1.0000] err@0.5 18.0 [2-66] err@t 0.8 [0-2] Brier 0.094 [0.012-0.243] ECE 0.198 [0.037-0.447]
+original split, TF 2.21, VGG16 [0,1] n=5 test=98 AUROC 0.9994 [0.9986-1.0000] err@0.5 30.4 [3-62] err@t 0.8 [0-2] Brier 0.162 [0.019-0.290] ECE 0.266 [0.053-0.442]
+  TF 2.21 FP/FN by seed: 13/0, 62/0, 0/3, 0/30, 44/0
+  TF 2.22 FP/FN by seed: 0/3, 66/0, 5/0, 14/0, 2/0
+  predictions changed between versions, by seed: [16, 4, 8, 44, 42]
+original split, TF 2.22, VGG16 native n=5 test=98 AUROC 0.9993 [0.9986-1.0000] err@0.5 4.4 [1-14] err@t 1.8 [1-4] Brier 0.033 [0.006-0.105] ECE 0.047 [0.009-0.144]
+original split, TF 2.21, VGG16 native n=5 test=98 AUROC 0.9985 [0.9938-1.0000] err@0.5 2.6 [1-4] err@t 2.2 [1-5] Brier 0.019 [0.009-0.026] ECE 0.042 [0.023-0.065]
+  TF 2.21 FP/FN by seed: 1/0, 3/0, 4/0, 2/1, 1/1
+  TF 2.22 FP/FN by seed: 0/1, 0/1, 1/1, 14/0, 0/4
+  predictions changed between versions, by seed: [2, 4, 4, 13, 4]
+DenseNet121 crops, max errors 4
+divergent (AUROC >= 0.999, >= 10 errors): orig01_VGG16_PF_seed1 AUROC 1.0000 errors 66
+divergent (AUROC >= 0.999, >= 10 errors): orig01_VGG16_PF_seed3 AUROC 0.9991 errors 14
+divergent (AUROC >= 0.999, >= 10 errors): orignative_VGG16_PF_seed3 AUROC 0.9991 errors 14

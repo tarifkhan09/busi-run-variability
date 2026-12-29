@@ -61,10 +61,10 @@ def fig_seeds(rows):
     ys = {name: n - 1 - i for i, (name, _) in enumerate(groups)}
     tv, tl = ticks([0, 1, 2, 5, 10, 20, 50, 98])
     out = [PRE, r"""\begin{tikzpicture}
-\begin{axis}[width=8.6cm, height=""" + f"{0.46 * n + 1.8:.2f}" + r"""cm, ymin=-0.7, ymax=""" + f"{n - 0.3}" + r""",
+\begin{axis}[width=8.6cm, height=""" + f"{0.38 * n + 1.7:.2f}" + r"""cm, ymin=-0.7, ymax=""" + f"{n - 0.3}" + r""",
   ytick={""" + ",".join(str(ys[g]) for g, _ in groups) + "}, yticklabels={" + ",".join("{" + g + "}" for g, _ in groups) + r"""},
   xmin=-0.15, xmax=""" + f"{lg(98) + 0.1:.4f}" + ", xtick={" + tv + "}, xticklabels={" + tl + r"""},
-  ticklabel style={font=\footnotesize}, label style={font=\small}, xlabel={Test errors (FP + FN), log scale},
+  ticklabel style={font=\footnotesize}, label style={font=\small}, xlabel={Test errors $x$ (FP + FN), $\log(1+x)$ scale},
   xmajorgrids, grid style={black!10}, axis line style={black!70}, tick align=outside,
   legend cell align=left, legend style={font=\footnotesize, draw=none, legend columns=2, at={(0.4,1.01)}, anchor=south,
   /tikz/every even column/.append style={column sep=6pt}}]
@@ -107,8 +107,8 @@ def fig_auc_err(rows):
     xmin = math.floor((amin - 0.005) * 100) / 100
     tv, tl = ticks([0, 1, 2, 5, 10, 20, 50, 98])
     out = [PRE, r"""\begin{tikzpicture}
-\begin{axis}[width=8.6cm, height=5.0cm, xmin=""" + f"{xmin}" + r""", xmax=1.002, ymin=-0.15, ymax=""" + f"{lg(98) + 0.1:.4f}" + r""",
-  ytick={""" + tv + "}, yticklabels={" + tl + r"""}, xlabel={Test AUROC}, ylabel={Test errors at 0.5 (log scale)},
+\begin{axis}[width=8.6cm, height=4.3cm, xmin=""" + f"{xmin}" + r""", xmax=1.002, ymin=-0.15, ymax=""" + f"{lg(98) + 0.1:.4f}" + r""",
+  ytick={""" + tv + "}, yticklabels={" + tl + r"""}, xlabel={Test AUROC}, ylabel={Errors at 0.5, $\log(1+x)$},
   xticklabel style={/pgf/number format/fixed, /pgf/number format/precision=3},
   ticklabel style={font=\footnotesize}, label style={font=\small}, grid=major, grid style={black!10},
   axis line style={black!70}, legend cell align=left,
