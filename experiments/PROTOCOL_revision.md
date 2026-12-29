@@ -37,3 +37,15 @@ whatever they show. Analysis code: `analysis/revision_analysis.py`.
 
 ## Deviations
 None so far.
+
+## Addendum: exploratory runs (Stage D), declared 2026-12-29
+Written after the results of stages A-C were known and before any Stage D run. Stage B did not support its hypothesis,
+and VGG16-PF with [0, 1] scaling no longer showed the large spread of errors of the earlier runs. Stages B and the
+earlier runs differ in split, seeds and library versions, so the cause is unknown.
+- Runs: VGG16-PF on the original split, seeds 0-4, [0, 1] and native scaling, in the Stage A-C environment
+  (TensorFlow 2.22.0, Keras 3.15.1, Tesla T4). [0, 1] with seed 0 is `gpurep_VGG16_PF_seed0_rep1`; the other 9 runs are new.
+- Comparison: the earlier runs with the same split, seeds and settings (TensorFlow 2.21.0, Keras 3.13.2). Reported:
+  errors at 0.5 of every run, mean, SD and range. Descriptive, no test.
+- Reading: a large spread again points to the split or seeds; a small spread points to the software environment. Five
+  seeds cannot prove either, and the versions of other packages may also differ.
+All 9 runs are reported, whatever they show.
