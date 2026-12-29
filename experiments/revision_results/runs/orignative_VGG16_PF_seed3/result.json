@@ -1,0 +1,50 @@
+{
+ "val_auroc": 1.0,
+ "test_auroc": 0.9990530303030303,
+ "val_at_0.5": {
+  "tp": 31,
+  "tn": 54,
+  "fp": 12,
+  "fn": 0
+ },
+ "test_at_0.5": {
+  "tp": 32,
+  "tn": 52,
+  "fp": 14,
+  "fn": 0
+ },
+ "thr_val": 0.9964141249656677,
+ "test_at_thr": {
+  "tp": 31,
+  "tn": 65,
+  "fp": 1,
+  "fn": 1
+ },
+ "tag": "orignative_VGG16_PF_seed3",
+ "backbone": "VGG16",
+ "strategy": "PF",
+ "seed": 3,
+ "data": "/content/ms/BUSI_split",
+ "note": "stage D, original split, native scaling",
+ "freeze": 0.6,
+ "lr": 0.0001,
+ "epochs_run": 25,
+ "best_epoch": 5,
+ "val_loss_at_best": 0.45250147581100464,
+ "class_weights": {
+  "0": 0.740983606557377,
+  "1": 1.5374149659863945
+ },
+ "minutes": 3.9,
+ "env": {
+  "python": "3.13.18",
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4, 580.82.07",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time": "2026-12-29 03:35:39"
+ }
+}
